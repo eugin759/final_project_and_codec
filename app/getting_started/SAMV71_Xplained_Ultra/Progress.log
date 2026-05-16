@@ -1,0 +1,10 @@
+CONVERTING	C:\SAMV71x2\app\getting_started\SAMV71_Xplained_Ultra\Debug\getting_started.elf
+LOADING	C:\SAMV71x2\app\getting_started\SAMV71_Xplained_Ultra\Debug\getting_started.elf
+ANALYZING
+ANALYZING
+EMULATION	POD: Cortex (JTAG,SWD)   CPU: Cortex-M7
+DEBUG	PROTOCOL: SWD; RESET: SoC
+LOADING 	269908 bytes
+UMI INFO	Loading UMI monitor...
+PROGRAMMING	Atmel ATSAMV7 (2048 kB) (5 sectors)
+UMI INFO	Unloading UMI monitor...
