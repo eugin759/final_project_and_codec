@@ -17,14 +17,12 @@ static const wm8904_reg_t wm8904_init_seq[] = {
     { 0x04, {0x00, 0x19} }, /* R4: Bias y VMID (Encendido analógico) */
     { 0x05, {0x00, 0x47} }, /* R5: VMID startup rápido */
     { 0x0D, {0x00, 0x01} }, /* R13: MIC Bias enable */
-    { 0x0C, {0x00, 0x03} }, /* R12: PGA enable (INL_ENA y INR_ENA) */
-    { 0x12, {0x00, 0x03} }, /* R18: ADC enable (ADCL_ENA y ADCR_ENA) */
+    { 0x0E, {0x00, 0x03} }, /* R14: PGA enable (L y R) */
+    { 0x0F, {0x00, 0x03} }, /* R15: ADC enable (L y R) */
     { 0x14, {0x84, 0x5E} }, /* R20: FLL Control 1 */
     { 0x16, {0x00, 0x06} }, /* R22: Clock Rates 1 */
-    { 0x2C, {0x00, 0x1F} }, /* R44: Input Left (Max Volume, Unmuted) */
-    { 0x2D, {0x00, 0x1F} }, /* R45: Input Right (Max Volume, Unmuted) */
-    { 0x2E, {0x00, 0x11} }, /* R46: Analogue Left Input 1 (Differential Line: IN1L+, IN2L-) */
-    { 0x2F, {0x00, 0x21} }, /* R47: Analogue Right Input 1 (Differential Line: IN1R+, IN3R-) */
+    { 0x2C, {0x00, 0x05} }, /* R44: Input Left (IN1L al PGA) */
+    { 0x2E, {0x00, 0x05} }, /* R46: Input Right (IN1R al PGA) */
     { 0x18, {0x00, 0x02} }, /* R24: Audio Interface 0 (I2S 16-bit) */
     { 0x19, {0x00, 0x02} }  /* R25: Audio Interface 1 (Sample Rate) */
 };

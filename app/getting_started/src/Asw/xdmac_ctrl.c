@@ -44,14 +44,10 @@ void XDMAC_Start_Rx_Transfer(uint32_t *dest_buffer, uint32_t length)
         | XDMAC_CC_DWIDTH_WORD
         | XDMAC_CC_SAM_FIXED_AM
         | XDMAC_CC_DAM_INCREMENTED_AM
-        | XDMAC_CC_PERID(33); /* HW Interface 33 = SSC RX */
+        | XDMAC_CC_PERID(ID_SSC);
 
     /* 6. Clear pending interrupts for the channel (read clears it) */
     (void)XDMAC->XDMAC_CHID[XDMAC_CH_SSC_RX].XDMAC_CIS;
-
-    /* Flush SSC registers to clear RXOVR and RXRDY before enabling DMA */
-    (void)SSC->SSC_SR;
-    (void)SSC->SSC_RHR;
 
     /* 7. Enable the channel to arm the background transfer */
     XDMAC->XDMAC_GE = (XDMAC_GE_EN0 << XDMAC_CH_SSC_RX);
